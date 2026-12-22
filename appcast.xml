@@ -5,18 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <title>素材同步 Mac</title>
 <sparkle:bundleIdentifier>studio.mediasync.cardimport</sparkle:bundleIdentifier>
 <item>
-<title>版本 1.1.1</title>
-<sparkle:version>4</sparkle:version>
-<sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+<title>版本 1.1.2</title>
+<sparkle:version>5</sparkle:version>
+<sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<description sparkle:format="plain-text">Mac 版更新现由独立的 GitHub Releases 仓库提供，无需登录即可检查和下载。
-点击侧栏版本号或菜单栏「检查更新…」查看新版。确认更新后，应用会等待同步和编辑结束，备份配置与归档记录，再安装并重启。
+<description sparkle:format="plain-text">- 侧栏左下角的更新入口采用新的图标和动画。下载时圆环持续旋转，百分比变化时位置保持不变。
+- 后台检查时保留当前版本号或新版提示。等待更新时可悬停查看原因，更新失败后可在原处重试。
+- 将「登录时启动」改为「开机自启」。移除侧栏的「退出」，可从菜单栏选择「退出素材同步」。
 
-适用于 macOS 14 及以上。当前使用 Apple Development 签名，尚未经过 Developer ID 签名与 Apple 公证。</description>
-<enclosure url="https://github.com/ea5y/media-sync-mac-release/releases/download/v1.1.1/MediaSyncMac-1.1.1.zip" type="application/octet-stream" length="2504253" sparkle:edSignature="xzuq+xibgECDRTEHdglESZ85kayNneghIGBa+/uJPHqDCSaMV33UOmLVx5wggau9lwDXfGneRmYW05ctXQ5DBA=="></enclosure>
+适用于 macOS 14 及以上，支持 Apple Silicon 和 Intel。当前使用 Apple Development 签名，尚未经过 Developer ID 签名与 Apple 公证。</description>
+<enclosure url="https://github.com/ea5y/media-sync-mac-release/releases/download/v1.1.2/MediaSyncMac-1.1.2.zip" type="application/octet-stream" length="2293673" sparkle:edSignature="S/KpUyDm7OOQ59EF3YPoGz8gcu9D4M4CnSFwEm8D/uhO/fMUqHr7FLJvSWHeEsQsYtT4fvWeAxLthMRSYNV4DQ=="></enclosure>
 </item>
 </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 0BAHft4waV8yBwBxWWV8a2hxFNG43FVYVbd6e7PAQRfC9ScixDQd56NbslUEjlMHjVz2TFSAIaTmL5CAwu9FBA==
-length: 1467
+edSignature: 64QwTCx9PWdlVIq+X+sAawAtidKlS/829n6LYMJDL52SihxbhwRnWIZDeskd9zz9Qz5ReUclGJR4nPX42rSxDQ==
+length: 1621
 -->
