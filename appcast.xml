@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+<channel>
+<title>素材同步 Mac</title>
+<sparkle:bundleIdentifier>studio.mediasync.cardimport</sparkle:bundleIdentifier>
+<item>
+<title>版本 1.1.1</title>
+<sparkle:version>4</sparkle:version>
+<sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description sparkle:format="plain-text">Mac 版更新现由独立的 GitHub Releases 仓库提供，无需登录即可检查和下载。
+点击侧栏版本号或菜单栏「检查更新…」查看新版。确认更新后，应用会等待同步和编辑结束，备份配置与归档记录，再安装并重启。
+
+适用于 macOS 14 及以上。当前使用 Apple Development 签名，尚未经过 Developer ID 签名与 Apple 公证。</description>
+<enclosure url="https://github.com/ea5y/media-sync-mac-release/releases/download/v1.1.1/MediaSyncMac-1.1.1.zip" type="application/octet-stream" length="2504253" sparkle:edSignature="xzuq+xibgECDRTEHdglESZ85kayNneghIGBa+/uJPHqDCSaMV33UOmLVx5wggau9lwDXfGneRmYW05ctXQ5DBA=="></enclosure>
+</item>
+</channel>
+</rss><!-- sparkle-signatures:
+edSignature: 0BAHft4waV8yBwBxWWV8a2hxFNG43FVYVbd6e7PAQRfC9ScixDQd56NbslUEjlMHjVz2TFSAIaTmL5CAwu9FBA==
+length: 1467
+-->
