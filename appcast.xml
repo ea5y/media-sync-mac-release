@@ -5,20 +5,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <title>素材同步 Mac</title>
 <sparkle:bundleIdentifier>studio.mediasync.cardimport</sparkle:bundleIdentifier>
 <item>
-<title>版本 1.1.5</title>
-<sparkle:version>8</sparkle:version>
-<sparkle:shortVersionString>1.1.5</sparkle:shortVersionString>
+<title>版本 1.1.6</title>
+<sparkle:version>9</sparkle:version>
+<sparkle:shortVersionString>1.1.6</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<description sparkle:format="plain-text">- 同步中心新增「进行中」和「已完成」两个标签页。传输和校验中的文件置顶，排队文件紧随其后。每个文件单独显示进度，校验通过后计入完成数。
-- 默认同时传输 3 个文件，另有 1 个独立校验任务。可在菜单栏「同步设置 → 同时传输」中选择 1～6 个，下次开始或继续同步时生效。支持逐文件续传，兼容 1.1.4 的断点。
-- 剩余时间按近期传输和校验速度估算，以小时、分钟和秒显示。
-- 设备方案预览会显示按原有规则拼接的完整路径，自动添加的设备目录与所选目录同名时会提示。保存规则保持不变。
+<description sparkle:format="plain-text">- 新文件写入后可同时回读校验多个文件，减少等待。传输和校验默认各 3 个，可在菜单栏「同步设置」中分别选择 1～6 个，下次开始或继续同步时生效。已有的传输并发设置会保留。
+- 同步中心将旧文件复查选项改为「重新校验已归档的文件」。新文件始终会完整校验。勾选后，扫描时还会复查当前来源中已归档的文件，读取 NAS 副本会增加网络流量。
 
 适用于 macOS 14 及以上，支持 Apple Silicon 和 Intel。当前使用 Apple Development 签名，尚未经过 Developer ID 签名与 Apple 公证。</description>
-<enclosure url="https://github.com/ea5y/media-sync-mac-release/releases/download/v1.1.5/MediaSyncMac-1.1.5.zip" type="application/octet-stream" length="2494774" sparkle:edSignature="RbOt7KGUuJZWDcks4qsUlZ2zDBabPQo8IMj1YaDZ7Waptnk/6Birdj2UeQ123m6Kg3/5cZNK7o7uhISmB5FUDA=="></enclosure>
+<enclosure url="https://github.com/ea5y/media-sync-mac-release/releases/download/v1.1.6/MediaSyncMac-1.1.6.zip" type="application/octet-stream" length="2502183" sparkle:edSignature="+1pCbIdfStM/yWbnSLYiQ/awv8nNZYjzbbXICczxGgtDiLHdcXUR0Bvcc5qsRytggk0d2WxPd+MRYrNZ0uXaDg=="></enclosure>
 </item>
 </channel>
 </rss><!-- sparkle-signatures:
-edSignature: bUdtIO+AkxYOP+CxmLNwxsHzypolxWKogMkhqR37vSD3+v08GOpELt7Y1ZuJLxZVyKoO+YxmLFXrZbtd3hesBw==
-length: 1901
+edSignature: CTH+aQW6kIQFHFcqJhqfAjeKHG8OGuGCgMJQQZJ4OIo+6cIFHkIu/kRljPCbqscJZ51jJkCJza2w/Nf+wkvTCA==
+length: 1696
 -->
