@@ -5,18 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <title>素材同步 Mac</title>
 <sparkle:bundleIdentifier>studio.mediasync.cardimport</sparkle:bundleIdentifier>
 <item>
-<title>版本 1.1.3</title>
-<sparkle:version>6</sparkle:version>
-<sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
+<title>版本 1.1.4</title>
+<sparkle:version>7</sparkle:version>
+<sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<description sparkle:format="plain-text">- 将「开机自启」移到菜单栏。点存储卡图标即可切换，勾选表示已开启。每次打开菜单时，勾选状态都会与 macOS 设置同步。
-- 移除侧栏底部的开关和分隔线，保留左下角的版本号和更新动画。点击版本号即可检查更新。
+<description sparkle:format="plain-text">- 扫描和同步都可以暂停。继续同步时沿用原清单，跳过已完成的文件。暂停同步后重新打开应用，选回原来源、方案和项目即可继续。
+- 大文件支持断点续传。先核对已传部分，再追加剩余内容，写完后仍会回读整个文件并校验。
+- NAS 断连后自动重试三次，等待期间其他来源可继续同步。若共享目录已卸载，请在 Finder 中重新连接后点「继续同步」。
 
 适用于 macOS 14 及以上，支持 Apple Silicon 和 Intel。当前使用 Apple Development 签名，尚未经过 Developer ID 签名与 Apple 公证。</description>
-<enclosure url="https://github.com/ea5y/media-sync-mac-release/releases/download/v1.1.3/MediaSyncMac-1.1.3.zip" type="application/octet-stream" length="2288605" sparkle:edSignature="agWificiI/I8vswefw3BhYjT9/EpjMvs/wTjEjUfMyoyi4LSnS4LfVvxgqTsWujT8CcEy6tvlhYlH2dmyuKPAQ=="></enclosure>
+<enclosure url="https://github.com/ea5y/media-sync-mac-release/releases/download/v1.1.4/MediaSyncMac-1.1.4.zip" type="application/octet-stream" length="2373241" sparkle:edSignature="ThDGnxj/pvwmoirqV3ImNbv0VSn5QkZKEttsL/kDo6dDiYCBRN/639bEsrYKhkYiZ21+mAPgmtItxBwgSk9QBw=="></enclosure>
 </item>
 </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FNyYrYyupmRbUTCqBnHxgJqK80H9/VFP7ZmDlaPt9kNoidyGWpthxZl0bbbmeeK86OvMfirBAiEYLAPVUwJtDw==
-length: 1517
+edSignature: CHtbFFzfJIooRK3V3rBzW46zXJiIsEteICKIFqcewnf1pzUvnVqHtSvpzN3PJda2sidpGqaYW52HgUed1FgwBA==
+length: 1693
 -->
