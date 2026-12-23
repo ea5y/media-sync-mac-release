@@ -5,19 +5,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <title>素材同步 Mac</title>
 <sparkle:bundleIdentifier>studio.mediasync.cardimport</sparkle:bundleIdentifier>
 <item>
-<title>版本 1.1.4</title>
-<sparkle:version>7</sparkle:version>
-<sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
+<title>版本 1.1.5</title>
+<sparkle:version>8</sparkle:version>
+<sparkle:shortVersionString>1.1.5</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<description sparkle:format="plain-text">- 扫描和同步都可以暂停。继续同步时沿用原清单，跳过已完成的文件。暂停同步后重新打开应用，选回原来源、方案和项目即可继续。
-- 大文件支持断点续传。先核对已传部分，再追加剩余内容，写完后仍会回读整个文件并校验。
-- NAS 断连后自动重试三次，等待期间其他来源可继续同步。若共享目录已卸载，请在 Finder 中重新连接后点「继续同步」。
+<description sparkle:format="plain-text">- 同步中心新增「进行中」和「已完成」两个标签页。传输和校验中的文件置顶，排队文件紧随其后。每个文件单独显示进度，校验通过后计入完成数。
+- 默认同时传输 3 个文件，另有 1 个独立校验任务。可在菜单栏「同步设置 → 同时传输」中选择 1～6 个，下次开始或继续同步时生效。支持逐文件续传，兼容 1.1.4 的断点。
+- 剩余时间按近期传输和校验速度估算，以小时、分钟和秒显示。
+- 设备方案预览会显示按原有规则拼接的完整路径，自动添加的设备目录与所选目录同名时会提示。保存规则保持不变。
 
 适用于 macOS 14 及以上，支持 Apple Silicon 和 Intel。当前使用 Apple Development 签名，尚未经过 Developer ID 签名与 Apple 公证。</description>
-<enclosure url="https://github.com/ea5y/media-sync-mac-release/releases/download/v1.1.4/MediaSyncMac-1.1.4.zip" type="application/octet-stream" length="2373241" sparkle:edSignature="ThDGnxj/pvwmoirqV3ImNbv0VSn5QkZKEttsL/kDo6dDiYCBRN/639bEsrYKhkYiZ21+mAPgmtItxBwgSk9QBw=="></enclosure>
+<enclosure url="https://github.com/ea5y/media-sync-mac-release/releases/download/v1.1.5/MediaSyncMac-1.1.5.zip" type="application/octet-stream" length="2494774" sparkle:edSignature="RbOt7KGUuJZWDcks4qsUlZ2zDBabPQo8IMj1YaDZ7Waptnk/6Birdj2UeQ123m6Kg3/5cZNK7o7uhISmB5FUDA=="></enclosure>
 </item>
 </channel>
 </rss><!-- sparkle-signatures:
-edSignature: CHtbFFzfJIooRK3V3rBzW46zXJiIsEteICKIFqcewnf1pzUvnVqHtSvpzN3PJda2sidpGqaYW52HgUed1FgwBA==
-length: 1693
+edSignature: bUdtIO+AkxYOP+CxmLNwxsHzypolxWKogMkhqR37vSD3+v08GOpELt7Y1ZuJLxZVyKoO+YxmLFXrZbtd3hesBw==
+length: 1901
 -->
