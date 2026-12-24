@@ -5,22 +5,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <title>素材同步 Mac</title>
 <sparkle:bundleIdentifier>studio.mediasync.cardimport</sparkle:bundleIdentifier>
 <item>
-<title>版本 1.2.0</title>
-<sparkle:version>11</sparkle:version>
-<sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+<title>版本 1.2.1</title>
+<sparkle:version>12</sparkle:version>
+<sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<description sparkle:format="plain-text">- 新增「存储管理」。多台设备可以共用保存位置，原有本地和 SMB 方案保持不变。
-- 支持 rsync 直连 NAS，无需在 Finder 挂载。传输由接收端校验，省去整份文件回读。支持断点续传、断线重试和同名文件核对，默认同时传输 2 个文件，可在菜单栏「同步设置」中调整。
-- 大批量同步时默认收起排队文件，优先显示正在处理的文件和进度。
-- 应用内更新成功并重启后，自动打开同步中心。
+<description sparkle:format="plain-text">同步中心新增三种扫描方式，适用于本地目录、SMB 和 rsync 直连。
 
-使用 rsync 时，请先在「存储管理」添加连接，再到「设备管理」选择保存位置。密码保存在 Mac 钥匙串。直连传输不加密，请仅在可信局域网使用。
+- 智能扫描（默认）检查已归档文件是否存在、大小是否一致。如果 NAS 上的日期目录被删除，只要卡上还保留原件，重新扫描即可找出缺失文件，开始同步后会重建目录并补传。
+- 快速扫描根据本机归档记录跳过已同步文件，无法发现目标中已删除或修改的副本。
+- 完整校验会读取并核对已归档文件的内容，可发现大小未变的内容差异，耗时较长。
+
+继续暂停的任务会沿用原清单和扫描方式。切换扫描方式并重新扫描前，应用会提示是否放弃当前断点。
 
 适用于 macOS 14 及以上，支持 Apple Silicon 和 Intel。当前使用 Apple Development 签名，尚未经过 Developer ID 签名与 Apple 公证。</description>
-<enclosure url="https://github.com/ea5y/media-sync-mac-release/releases/download/v1.2.0/MediaSyncMac-1.2.0.zip" type="application/octet-stream" length="2791706" sparkle:edSignature="9y+ZjSuv4jconfCScIRa6bFrkao2mcPQfm3jYnHzfsXBu265j1eGqrwD+2pkq2lzYxdZ+gqQuzVKsXpmq88CAQ=="></enclosure>
+<enclosure url="https://github.com/ea5y/media-sync-mac-release/releases/download/v1.2.1/MediaSyncMac-1.2.1.zip" type="application/octet-stream" length="2811066" sparkle:edSignature="yKf3V10LKMcSsWym9btmNZoz+Y4+0BQTp/tAT91ihGTRAx/3wNX+eY6u6CZlYOS7ReM93fEL4OdP0x298A2+Bg=="></enclosure>
 </item>
 </channel>
 </rss><!-- sparkle-signatures:
-edSignature: vvPe0PffGTg6xHSM9rQliRd4SrXbEcpsyFnMwMOv4jXKkbdWu4Ngy7rwCzu05aou4nPGG6dwXWj+R+P6NMWYBw==
-length: 1936
+edSignature: YX+z4+WdyKBjobW2frRoUSa369j3Ze2WHR6NCeq/wxBM3Jc9NZPxE+xeehQ6gQzcYO8HmBtXkp/IjUTFmUhBBg==
+length: 1918
 -->
