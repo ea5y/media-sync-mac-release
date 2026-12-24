@@ -5,18 +5,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 <title>素材同步 Mac</title>
 <sparkle:bundleIdentifier>studio.mediasync.cardimport</sparkle:bundleIdentifier>
 <item>
-<title>版本 1.1.7</title>
-<sparkle:version>10</sparkle:version>
-<sparkle:shortVersionString>1.1.7</sparkle:shortVersionString>
+<title>版本 1.2.0</title>
+<sparkle:version>11</sparkle:version>
+<sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<description sparkle:format="plain-text">- 修复大批量同步时点击「全部暂停」后界面长时间无响应的问题。减少文件列表和侧栏的重复刷新，点击暂停后停止显示后续传输进度，等待当前读写结束并保存断点。
-- 保留原有的传输和校验并发设置。更新后，已暂停的任务可在同步中心点击「继续同步」从断点恢复。
+<description sparkle:format="plain-text">- 新增「存储管理」。多台设备可以共用保存位置，原有本地和 SMB 方案保持不变。
+- 支持 rsync 直连 NAS，无需在 Finder 挂载。传输由接收端校验，省去整份文件回读。支持断点续传、断线重试和同名文件核对，默认同时传输 2 个文件，可在菜单栏「同步设置」中调整。
+- 大批量同步时默认收起排队文件，优先显示正在处理的文件和进度。
+- 应用内更新成功并重启后，自动打开同步中心。
+
+使用 rsync 时，请先在「存储管理」添加连接，再到「设备管理」选择保存位置。密码保存在 Mac 钥匙串。直连传输不加密，请仅在可信局域网使用。
 
 适用于 macOS 14 及以上，支持 Apple Silicon 和 Intel。当前使用 Apple Development 签名，尚未经过 Developer ID 签名与 Apple 公证。</description>
-<enclosure url="https://github.com/ea5y/media-sync-mac-release/releases/download/v1.1.7/MediaSyncMac-1.1.7.zip" type="application/octet-stream" length="2501626" sparkle:edSignature="cBa6VIKjxv8YuoJSVnlP9IUwJJKgpiVqIkrqY+mKgVzGkfSkb09GvZWSjCBELkTtiItIOEnsu1ZHnTOz8Ev0Aw=="></enclosure>
+<enclosure url="https://github.com/ea5y/media-sync-mac-release/releases/download/v1.2.0/MediaSyncMac-1.2.0.zip" type="application/octet-stream" length="2791706" sparkle:edSignature="9y+ZjSuv4jconfCScIRa6bFrkao2mcPQfm3jYnHzfsXBu265j1eGqrwD+2pkq2lzYxdZ+gqQuzVKsXpmq88CAQ=="></enclosure>
 </item>
 </channel>
 </rss><!-- sparkle-signatures:
-edSignature: L+6ypIzixgKnmKdmb7Do0T02uWkhaEX/J6McpCDHvtwsc7srA0nIeV7cP9BCjBHC/1A+5V5nPgkKyV5IgaqsBw==
-length: 1589
+edSignature: vvPe0PffGTg6xHSM9rQliRd4SrXbEcpsyFnMwMOv4jXKkbdWu4Ngy7rwCzu05aou4nPGG6dwXWj+R+P6NMWYBw==
+length: 1936
 -->
